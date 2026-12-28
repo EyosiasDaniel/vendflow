@@ -1,0 +1,47 @@
+# Dependencies
+node_modules/
+
+# Build output and caches
+dist/
+build/
+.vite/
+*.tsbuildinfo
+.eslintcache
+
+# Tests
+coverage/
+test-results/
+playwright-report/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+
+# Logs
+logs/
+*.log
+
+# Local data and database dumps
+.data/
+*.dump
+*.sql.gz
+
+# Local overrides
+docker-compose.override.yml
+compose.override.yaml
+.claude/settings.local.json
+CLAUDE.local.md
+
+# Editors and OS
+.idea/
+.vscode/*
+!.vscode/extensions.json
+.DS_Store
+Thumbs.db
+Desktop.ini
